@@ -232,12 +232,36 @@
     "published_at": "2025-10-15"
   },
   {
+    "title": "Auditoria GTM: guia completo do Google Tag Manager",
+    "slug": "auditoria-container-google-tag-manager-gtm",
+    "url": "https://adrock.com.br/blog/auditoria-container-google-tag-manager-gtm",
+    "description": "Guia técnico de auditoria GTM: valide tags, acionadores, Data Layer, Consent Mode, eventos duplicados, segurança e performance com checklist.",
+    "category": "Analytics e Dados",
+    "published_at": "2026-11-26"
+  },
+  {
+    "title": "Auditoria GA4: qualidade de eventos e parâmetros",
+    "slug": "auditoria-qualidade-eventos-ga4",
+    "url": "https://adrock.com.br/blog/auditoria-qualidade-eventos-ga4",
+    "description": "Audite eventos e parâmetros do GA4: nomenclatura, cardinalidade, duplicidade, DebugView, BigQuery e eventos principais com checklist técnico.",
+    "category": "Analytics e Dados",
+    "published_at": "2026-11-26"
+  },
+  {
     "title": "Auditoria técnica de métricas: como validar dados, detectar erros e garantir integridade no GA4 + BigQuery | Ad Rock",
     "slug": "auditoria-tecnica-metricas-ga4-bigquery",
     "url": "https://adrock.com.br/blog/auditoria-tecnica-metricas-ga4-bigquery",
     "description": "Como auditar métricas, identificar inconsistências e garantir integridade dos dados usando GA4, BigQuery e validações sistemáticas.",
     "category": "Analytics e Dados",
     "published_at": "2025-11-29"
+  },
+  {
+    "title": "Auditoria de Tracking Digital: guia GA4, GTM e Ads",
+    "slug": "auditoria-tracking-digital",
+    "url": "https://adrock.com.br/blog/auditoria-tracking-digital",
+    "description": "Guia de auditoria de tracking digital: GA4, GTM, Google Ads, Meta CAPI, Consent Mode, atribuição e governança da qualidade dos dados.",
+    "category": "Analytics e Dados",
+    "published_at": "2026-11-26"
   },
   {
     "title": "Automação com Google Ads API: Como Otimizar Keywords de Baixo Volume com Dados Reais | Ad Rock",
