@@ -136,6 +136,14 @@
     "published_at": "2025-08-15"
   },
   {
+    "title": "Algoritmo do Meta Ads: 19 estratégias de performance",
+    "slug": "algoritmo-meta-ads-estrategias-performance",
+    "url": "https://adrock.com.br/blog/algoritmo-meta-ads-estrategias-performance",
+    "description": "Entenda Andromeda, GEM, leilão, criativos, CPA, ROAS, CAPI e 19 estratégias práticas para otimizar campanhas no Meta Ads.",
+    "category": "Mídia e Performance",
+    "published_at": "2026-12-08"
+  },
+  {
     "title": "Como alinhar definições de conversão entre GA4, Ads e CRM (e finalmente parar com divergências) | Ad Rock",
     "slug": "alinhar-conversoes-ga4-crm-google-ads",
     "url": "https://adrock.com.br/blog/alinhar-conversoes-ga4-crm-google-ads",
@@ -246,6 +254,14 @@
     "description": "Guia técnico de auditoria GTM: valide tags, acionadores, Data Layer, Consent Mode, eventos duplicados, segurança e performance com checklist.",
     "category": "Analytics e Dados",
     "published_at": "2026-11-26"
+  },
+  {
+    "title": "Deduplicação de conversões: GA4, Google Ads e Meta",
+    "slug": "auditoria-deduplicacao-conversoes",
+    "url": "https://adrock.com.br/blog/auditoria-deduplicacao-conversoes",
+    "description": "Audite transaction_id, event_id, idempotência e conversões redundantes entre GA4, Google Ads e Meta CAPI.",
+    "category": "Analytics e Dados",
+    "published_at": "2026-12-08"
   },
   {
     "title": "Auditoria Meta Pixel e CAPI: qualidade dos sinais",

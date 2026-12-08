@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "article_count": 340,
+  "article_count": 342,
   "articles": [
     {
       "slug": "10-pilares-do-geo-visibilidade-ia-search",
@@ -122,6 +122,13 @@
       "content_bytes": 5070
     },
     {
+      "slug": "algoritmo-meta-ads-estrategias-performance",
+      "url": "https://adrock.com.br/blog/algoritmo-meta-ads-estrategias-performance",
+      "path": "blog-articles/algoritmo-meta-ads-estrategias-performance.json",
+      "content_length": 11744,
+      "content_bytes": 12178
+    },
+    {
       "slug": "alinhar-conversoes-ga4-crm-google-ads",
       "url": "https://adrock.com.br/blog/alinhar-conversoes-ga4-crm-google-ads",
       "path": "blog-articles/alinhar-conversoes-ga4-crm-google-ads.json",
@@ -209,22 +216,29 @@
       "slug": "auditoria-consent-mode-v2-impacto-mensuracao",
       "url": "https://adrock.com.br/blog/auditoria-consent-mode-v2-impacto-mensuracao",
       "path": "blog-articles/auditoria-consent-mode-v2-impacto-mensuracao.json",
-      "content_length": 3948,
-      "content_bytes": 4089
+      "content_length": 4174,
+      "content_bytes": 4317
     },
     {
       "slug": "auditoria-container-google-tag-manager-gtm",
       "url": "https://adrock.com.br/blog/auditoria-container-google-tag-manager-gtm",
       "path": "blog-articles/auditoria-container-google-tag-manager-gtm.json",
-      "content_length": 5843,
-      "content_bytes": 6049
+      "content_length": 6076,
+      "content_bytes": 6284
+    },
+    {
+      "slug": "auditoria-deduplicacao-conversoes",
+      "url": "https://adrock.com.br/blog/auditoria-deduplicacao-conversoes",
+      "path": "blog-articles/auditoria-deduplicacao-conversoes.json",
+      "content_length": 5246,
+      "content_bytes": 5431
     },
     {
       "slug": "auditoria-meta-pixel-conversions-api",
       "url": "https://adrock.com.br/blog/auditoria-meta-pixel-conversions-api",
       "path": "blog-articles/auditoria-meta-pixel-conversions-api.json",
-      "content_length": 3760,
-      "content_bytes": 3869
+      "content_length": 4028,
+      "content_bytes": 4143
     },
     {
       "slug": "auditoria-qualidade-eventos-ga4",
@@ -244,15 +258,15 @@
       "slug": "auditoria-tracking-conversoes-google-ads",
       "url": "https://adrock.com.br/blog/auditoria-tracking-conversoes-google-ads",
       "path": "blog-articles/auditoria-tracking-conversoes-google-ads.json",
-      "content_length": 2941,
-      "content_bytes": 3062
+      "content_length": 3250,
+      "content_bytes": 3378
     },
     {
       "slug": "auditoria-tracking-digital",
       "url": "https://adrock.com.br/blog/auditoria-tracking-digital",
       "path": "blog-articles/auditoria-tracking-digital.json",
-      "content_length": 5312,
-      "content_bytes": 5485
+      "content_length": 5820,
+      "content_bytes": 6003
     },
     {
       "slug": "automacao-google-ads-api-keywords-baixo-volume",
