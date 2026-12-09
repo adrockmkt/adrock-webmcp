@@ -240,6 +240,14 @@
     "published_at": "2025-10-15"
   },
   {
+    "title": "Auditoria de Click IDs e UTMs: guia técnico",
+    "slug": "auditoria-click-ids-utms",
+    "url": "https://adrock.com.br/blog/auditoria-click-ids-utms",
+    "description": "Valide GCLID, FBCLID, UTMs, redirecionamentos e atribuição com testes técnicos de URLs e GA4.",
+    "category": "Analytics e Dados",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "Auditoria Consent Mode v2: dados e conversões",
     "slug": "auditoria-consent-mode-v2-impacto-mensuracao",
     "url": "https://adrock.com.br/blog/auditoria-consent-mode-v2-impacto-mensuracao",
@@ -262,6 +270,14 @@
     "description": "Audite transaction_id, event_id, idempotência e conversões redundantes entre GA4, Google Ads e Meta CAPI.",
     "category": "Analytics e Dados",
     "published_at": "2026-12-08"
+  },
+  {
+    "title": "Eventos duplicados no GA4 e GTM: auditoria técnica",
+    "slug": "auditoria-eventos-duplicados-ga4-gtm",
+    "url": "https://adrock.com.br/blog/auditoria-eventos-duplicados-ga4-gtm",
+    "description": "Identifique duplicidades no GA4 com GTM Preview, DevTools, testes SPA e consultas BigQuery.",
+    "category": "Analytics e Dados",
+    "published_at": "2026-12-09"
   },
   {
     "title": "Auditoria Meta Pixel e CAPI: qualidade dos sinais",
