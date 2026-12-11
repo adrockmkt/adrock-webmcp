@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "article_count": 344,
+  "article_count": 347,
   "articles": [
     {
       "slug": "10-pilares-do-geo-visibilidade-ia-search",
       "url": "https://adrock.com.br/blog/10-pilares-do-geo-visibilidade-ia-search",
       "path": "blog-articles/10-pilares-do-geo-visibilidade-ia-search.json",
-      "content_length": 8043,
-      "content_bytes": 8335
+      "content_length": 8494,
+      "content_bytes": 8809
     },
     {
       "slug": "a2ui-google-interfaces-geradas-por-agentes-ia",
@@ -241,6 +241,13 @@
       "content_bytes": 5431
     },
     {
+      "slug": "auditoria-enhanced-conversions",
+      "url": "https://adrock.com.br/blog/auditoria-enhanced-conversions",
+      "path": "blog-articles/auditoria-enhanced-conversions.json",
+      "content_length": 2513,
+      "content_bytes": 2578
+    },
+    {
       "slug": "auditoria-eventos-duplicados-ga4-gtm",
       "url": "https://adrock.com.br/blog/auditoria-eventos-duplicados-ga4-gtm",
       "path": "blog-articles/auditoria-eventos-duplicados-ga4-gtm.json",
@@ -281,6 +288,13 @@
       "path": "blog-articles/auditoria-tracking-digital.json",
       "content_length": 5820,
       "content_bytes": 6003
+    },
+    {
+      "slug": "auditoria-viabilidade-server-side-tagging",
+      "url": "https://adrock.com.br/blog/auditoria-viabilidade-server-side-tagging",
+      "path": "blog-articles/auditoria-viabilidade-server-side-tagging.json",
+      "content_length": 792,
+      "content_bytes": 810
     },
     {
       "slug": "automacao-google-ads-api-keywords-baixo-volume",
@@ -398,8 +412,8 @@
       "slug": "building-ai-ready-websites-technical-seo-automation",
       "url": "https://adrock.com.br/blog/building-ai-ready-websites-technical-seo-automation",
       "path": "blog-articles/building-ai-ready-websites-technical-seo-automation.json",
-      "content_length": 3784,
-      "content_bytes": 3802
+      "content_length": 4350,
+      "content_bytes": 4368
     },
     {
       "slug": "capsule-crm-for-smbs",
@@ -426,8 +440,8 @@
       "slug": "checklist-schema-seo-para-ia-e-google-2025",
       "url": "https://adrock.com.br/blog/checklist-schema-seo-para-ia-e-google-2025",
       "path": "blog-articles/checklist-schema-seo-para-ia-e-google-2025.json",
-      "content_length": 3074,
-      "content_bytes": 3130
+      "content_length": 3160,
+      "content_bytes": 3217
     },
     {
       "slug": "cloudflare-ai-crawlers-seo-content-independence-day-2026",
@@ -482,8 +496,8 @@
       "slug": "como-funciona-o-ranqueamento-da-ia-do-google",
       "url": "https://adrock.com.br/blog/como-funciona-o-ranqueamento-da-ia-do-google",
       "path": "blog-articles/como-funciona-o-ranqueamento-da-ia-do-google.json",
-      "content_length": 5311,
-      "content_bytes": 5458
+      "content_length": 3986,
+      "content_bytes": 4142
     },
     {
       "slug": "como-google-escolhe-urls-canonicas-seo",
@@ -811,8 +825,8 @@
       "slug": "from-seo-to-ai-visibility-entity-strategy",
       "url": "https://adrock.com.br/blog/from-seo-to-ai-visibility-entity-strategy",
       "path": "blog-articles/from-seo-to-ai-visibility-entity-strategy.json",
-      "content_length": 3505,
-      "content_bytes": 3523
+      "content_length": 3998,
+      "content_bytes": 4016
     },
     {
       "slug": "funil-de-marketing-2025-ia",
@@ -1126,8 +1140,8 @@
       "slug": "google-nao-esta-matando-o-schema",
       "url": "https://adrock.com.br/blog/google-nao-esta-matando-o-schema",
       "path": "blog-articles/google-nao-esta-matando-o-schema.json",
-      "content_length": 4299,
-      "content_bytes": 4434
+      "content_length": 4792,
+      "content_bytes": 4943
     },
     {
       "slug": "google-org-vs-google-for-nonprofits-diferenca-ongs",
@@ -1483,8 +1497,8 @@
       "slug": "menos-de-um-terco-das-buscas-google-geram-cliques",
       "url": "https://adrock.com.br/blog/menos-de-um-terco-das-buscas-google-geram-cliques",
       "path": "blog-articles/menos-de-um-terco-das-buscas-google-geram-cliques.json",
-      "content_length": 10908,
-      "content_bytes": 11205
+      "content_length": 10842,
+      "content_bytes": 11139
     },
     {
       "slug": "meta-ads-brasil-2026-tributacao",
@@ -2250,6 +2264,13 @@
       "content_bytes": 3838
     },
     {
+      "slug": "tendencias-seo-geo-digital-pr-2027",
+      "url": "https://adrock.com.br/blog/tendencias-seo-geo-digital-pr-2027",
+      "path": "blog-articles/tendencias-seo-geo-digital-pr-2027.json",
+      "content_length": 10476,
+      "content_bytes": 10930
+    },
+    {
       "slug": "tidio-chatbot-atendimento-omnichannel",
       "url": "https://adrock.com.br/blog/tidio-chatbot-atendimento-omnichannel",
       "path": "blog-articles/tidio-chatbot-atendimento-omnichannel.json",
@@ -2323,8 +2344,8 @@
       "slug": "voce-nao-pode-otimizar-para-ia",
       "url": "https://adrock.com.br/blog/voce-nao-pode-otimizar-para-ia",
       "path": "blog-articles/voce-nao-pode-otimizar-para-ia.json",
-      "content_length": 5680,
-      "content_bytes": 5935
+      "content_length": 6158,
+      "content_bytes": 6430
     },
     {
       "slug": "wati-io-whatsapp-business-automacao-meta",

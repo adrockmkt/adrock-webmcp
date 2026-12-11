@@ -1,0 +1,11 @@
+{
+  "slug": "auditoria-viabilidade-server-side-tagging",
+  "url": "https://adrock.com.br/blog/auditoria-viabilidade-server-side-tagging",
+  "title": "Server-Side Tagging: auditoria de viabilidade técnica",
+  "description": "Avalie arquitetura GTM server-side, consentimento, infraestrutura, custos, segurança e critérios de implantação.",
+  "category": "Analytics e Dados",
+  "published_at": "2026-12-10",
+  "content": "Server-side tagging transfere parte do processamento e encaminhamento de eventos para um ambiente controlado pela organização. Não elimina automaticamente a coleta no navegador, não recupera todos os sinais perdidos e não substitui uma implementação de tracking correta. A decisão deve considerar arquitetura, governança, volume e custo operacional.\nEste artigo integra o guia central de auditoria de tracking digital.\n1. Entenda a arquitetura\nNo GTM server-side, o navegador ou backend envia requisições a um endpoint de coleta. Um Client interpreta a requisição e cria dados de evento; tags do container servidor encaminham os dados autorizados aos destinos. Um domínio próprio pode melhorar o controle do fluxo, mas não garante que navegadores ou bloqueadores aceitem todas as requisições.",
+  "content_length": 792,
+  "content_bytes": 810
+}
