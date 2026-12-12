@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "article_count": 347,
+  "article_count": 350,
   "articles": [
     {
       "slug": "10-pilares-do-geo-visibilidade-ia-search",
@@ -255,11 +255,25 @@
       "content_bytes": 3091
     },
     {
+      "slug": "auditoria-importacao-conversoes-offline",
+      "url": "https://adrock.com.br/blog/auditoria-importacao-conversoes-offline",
+      "path": "blog-articles/auditoria-importacao-conversoes-offline.json",
+      "content_length": 1723,
+      "content_bytes": 1770
+    },
+    {
       "slug": "auditoria-meta-pixel-conversions-api",
       "url": "https://adrock.com.br/blog/auditoria-meta-pixel-conversions-api",
       "path": "blog-articles/auditoria-meta-pixel-conversions-api.json",
       "content_length": 4028,
       "content_bytes": 4143
+    },
+    {
+      "slug": "auditoria-privacidade-ios-perda-sinais",
+      "url": "https://adrock.com.br/blog/auditoria-privacidade-ios-perda-sinais",
+      "path": "blog-articles/auditoria-privacidade-ios-perda-sinais.json",
+      "content_length": 911,
+      "content_bytes": 938
     },
     {
       "slug": "auditoria-qualidade-eventos-ga4",
@@ -421,6 +435,13 @@
       "path": "blog-articles/capsule-crm-for-smbs.json",
       "content_length": 914,
       "content_bytes": 922
+    },
+    {
+      "slug": "case-porvir-plataforma-certificados",
+      "url": "https://adrock.com.br/blog/case-porvir-plataforma-certificados",
+      "path": "blog-articles/case-porvir-plataforma-certificados.json",
+      "content_length": 7953,
+      "content_bytes": 8212
     },
     {
       "slug": "chatgpt-ads-brasil-precos-segmentacao-ads-manager",

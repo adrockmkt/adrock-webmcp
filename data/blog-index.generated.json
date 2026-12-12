@@ -288,12 +288,28 @@
     "published_at": "2026-12-09"
   },
   {
+    "title": "Auditoria de conversões offline no Google Ads",
+    "slug": "auditoria-importacao-conversoes-offline",
+    "url": "https://adrock.com.br/blog/auditoria-importacao-conversoes-offline",
+    "description": "Audite a integração CRM e Google Ads, click IDs, horários, valores, deduplicação e resultados de importação.",
+    "category": "Analytics e Dados",
+    "published_at": "2026-12-11"
+  },
+  {
     "title": "Auditoria Meta Pixel e CAPI: qualidade dos sinais",
     "slug": "auditoria-meta-pixel-conversions-api",
     "url": "https://adrock.com.br/blog/auditoria-meta-pixel-conversions-api",
     "description": "Guia técnico de auditoria Meta Pixel e Conversions API: event_id, Event Match Quality, parâmetros, consentimento e testes.",
     "category": "Analytics e Dados",
     "published_at": "2026-12-05"
+  },
+  {
+    "title": "Privacidade no iOS: como identificar perdas de sinais de mensuração",
+    "slug": "auditoria-privacidade-ios-perda-sinais",
+    "url": "https://adrock.com.br/blog/auditoria-privacidade-ios-perda-sinais",
+    "description": "Diagnostique impactos de ATT, ITP, SKAdNetwork e AdAttributionKit na mensuração web e de aplicativos.",
+    "category": "Analytics e Dados",
+    "published_at": "2026-12-11"
   },
   {
     "title": "Auditoria GA4: qualidade de eventos e parâmetros",
@@ -478,6 +494,14 @@
     "description": "Discover Capsule CRM — a simple, powerful tool for managing leads and clients. Ideal for SMBs looking to scale with structure and clarity.",
     "category": "Ferramentas e Parcerias",
     "published_at": "2025-09-09"
+  },
+  {
+    "title": "Case Porvir: plataforma de emissão e envio de certificados",
+    "slug": "case-porvir-plataforma-certificados",
+    "url": "https://adrock.com.br/blog/case-porvir-plataforma-certificados",
+    "description": "Conheça o case Porvir: geração de certificados personalizados, envio por e-mail, fluxo guiado, relatórios e automação desenvolvidos pela Ad Rock.",
+    "category": "Código e Automação",
+    "published_at": "2026-12-11"
   },
   {
     "title": "ChatGPT Ads no Brasil: preços e segmentação | Ad Rock",

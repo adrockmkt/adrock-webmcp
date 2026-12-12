@@ -1,0 +1,11 @@
+{
+  "slug": "auditoria-privacidade-ios-perda-sinais",
+  "url": "https://adrock.com.br/blog/auditoria-privacidade-ios-perda-sinais",
+  "title": "Privacidade no iOS: como identificar perdas de sinais de mensuração",
+  "description": "Diagnostique impactos de ATT, ITP, SKAdNetwork e AdAttributionKit na mensuração web e de aplicativos.",
+  "category": "Analytics e Dados",
+  "published_at": "2026-12-11",
+  "content": "Perdas de sinais no iOS não constituem um único problema técnico. Restrições de navegador, permissões de aplicativos, consentimento, bloqueios e mecanismos de atribuição agregada afetam diferentes etapas. A auditoria deve separar web de app e identificar o ponto em que o sinal deixa de estar disponível.\nEste artigo integra o guia central de auditoria de tracking digital.\n1. Diferencie ATT, ITP e atribuição de aplicativos\nApp Tracking Transparency (ATT) regula a autorização para tracking conforme a definição da Apple em aplicativos. Intelligent Tracking Prevention (ITP) limita mecanismos de rastreamento no WebKit, incluindo determinadas formas de armazenamento e identificação entre sites. SKAdNetwork e AdAttributionKit oferecem mecanismos de atribuição de anúncios com proteção de privacidade. Não trate a autorização ATT como consentimento universal para tracking web.\n2. Mapeie a cadeia de mensuração",
+  "content_length": 911,
+  "content_bytes": 938
+}

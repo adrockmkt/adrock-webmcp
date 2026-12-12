@@ -1,0 +1,11 @@
+{
+  "slug": "auditoria-importacao-conversoes-offline",
+  "url": "https://adrock.com.br/blog/auditoria-importacao-conversoes-offline",
+  "title": "Auditoria de conversões offline no Google Ads",
+  "description": "Audite a integração CRM e Google Ads, click IDs, horários, valores, deduplicação e resultados de importação.",
+  "category": "Analytics e Dados",
+  "published_at": "2026-12-11",
+  "content": "O formulário enviado não é necessariamente o resultado comercial que a mídia deve otimizar. Uma importação offline permite devolver ao Google Ads etapas como lead qualificado ou venda confirmada. A auditoria verifica se a ocorrência registrada no CRM é elegível, identificável, transmitida corretamente e aceita pelo destino.\nEste artigo integra o guia central de auditoria de tracking digital.\n1. Defina a conversão de negócio antes da integração\nDocumente o evento que representa valor: lead qualificado, oportunidade ou venda. Defina a transição de estado que dispara a conversão, o horário real da ocorrência, moeda, valor e identificador único. Não envie toda alteração do CRM como nova conversão.\n2. Audite a captura dos identificadores\nVerifique marcação automática, preservação de gclid, gbraid e wbraid quando aplicáveis e associação ao registro do CRM. A disponibilidade de cada identificador depende do contexto e do método de importação. Não substitua um identificador ausente por outro inventado. Para enhanced conversions for leads, avalie também os dados próprios permitidos e o consentimento.\nGuia de auditoria de Click IDs e UTMs\n3. Contrato de dados e mapeamento\nO exemplo abaixo representa um registro interno de integração, não um payload pronto para qualquer API. O adaptador deve mapear os campos para o esquema vigente do Google Ads ou do conector utilizado. O horário precisa conter fuso explícito e representar a conversão, não a execução do upload.\n{\n\"lead_id\" : \"LEAD-1042\" ,\n\"conversion_action\" : \"Lead qualificado\" ,\n\"gclid\" : \"EXEMPLO_NAO_ENVIAR\" ,\n\"conversion_date_time\" : \"2026-12-04 14:35:00-03:00\" ,\n\"conversion_value\" : 150 ,\n\"currency_code\" : \"BRL\" ,\n\"order_id\" : \"LEAD-1042-QUALIFIED\"\n}",
+  "content_length": 1723,
+  "content_bytes": 1770
+}
