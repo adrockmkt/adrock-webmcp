@@ -1,0 +1,11 @@
+{
+  "slug": "auditoria-data-layer-ecommerce",
+  "url": "https://adrock.com.br/blog/auditoria-data-layer-ecommerce",
+  "title": "Data Layer para e-commerce: guia completo de auditoria",
+  "description": "Audite eventos de comércio eletrônico no GA4, dataLayer, items, valores, transaction_id e testes de regressão.",
+  "category": "Analytics e Dados",
+  "published_at": "2026-12-14",
+  "content": "A qualidade da mensuração de comércio eletrônico depende de um contrato de dados consistente entre a aplicação, o GTM e os destinos. A auditoria deve começar no catálogo e no backend de pedidos, não nos gráficos de receita do GA4.\nEste artigo integra o guia central de auditoria de tracking digital.\n1. Mapeie a jornada e os eventos\nAssocie view_item_list à exposição de listas, select_item à seleção, view_item à visualização de produto, add_to_cart e remove_from_cart às alterações confirmadas do carrinho, begin_checkout ao início do checkout, add_shipping_info e add_payment_info às etapas correspondentes, purchase à compra confirmada e refund ao reembolso. Não dispare purchase em clique de botão ou tentativa de pagamento.\n2. Contrato do Data Layer\nDefina nomes, tipos, obrigatoriedade, origem e cardinalidade. item_id deve ser estável e coerente com catálogo; price e quantity devem ser numéricos; currency deve seguir ISO 4217. O valor do evento purchase corresponde à soma de price vezes quantity dos itens, sem incluir frete e tributos informados separadamente. Documente descontos e arredondamentos.\nExemplo de compra confirmada\nwindow . dataLayer = window . dataLayer || [ ] ;\nwindow . dataLayer . push ( { ecommerce : null } ) ;\nwindow . dataLayer . push ( {\nevent : 'purchase' ,\necommerce : {\ntransaction_id : 'ORD-1042' ,\ncurrency : 'BRL' ,\nvalue : 249.90 ,\ntax : 0 ,\nshipping : 15.00 ,\nitems : [\n{ item_id : 'SKU-01' , item_name : 'Produto A' ,\nprice : 99.95 , quantity : 2 } ,\n{ item_id : 'SKU-02' , item_name : 'Produto B' ,\nprice : 50.00 , quantity : 1 }\n]\n}\n} ) ;",
+  "content_length": 1584,
+  "content_bytes": 1615
+}

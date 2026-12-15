@@ -1,0 +1,11 @@
+{
+  "slug": "auditoria-janelas-atribuicao",
+  "url": "https://adrock.com.br/blog/auditoria-janelas-atribuicao",
+  "title": "Janelas de atribuição: como evitar distorções nas métricas de performance",
+  "description": "Audite janelas, modelos, datas e divergências de atribuição entre GA4, Google Ads e Meta Ads.",
+  "category": "Analytics e Dados",
+  "published_at": "2026-12-14",
+  "content": "Uma conversão comercial pode ser atribuída a mais de uma plataforma sem que exista duplicidade na coleta. A janela de atribuição determina quais interações anteriores são elegíveis; o modelo determina como distribuir crédito entre elas. Auditar ambos é indispensável para interpretar CPA e ROAS.\nEste artigo integra o guia central de auditoria de tracking digital.\n1. Inventário das configurações\nRegistre por ação de conversão e campanha as janelas de clique, visualização e visualização engajada quando disponíveis, modelo, método de contagem, fuso e data de referência. No GA4, diferencie dimensões de sessão, primeiro usuário e atribuição de eventos principais. Não compare origem da sessão com crédito de conversão como se fossem a mesma métrica.\n2. Exemplo de jornada multicanal",
+  "content_length": 784,
+  "content_bytes": 818
+}

@@ -264,6 +264,14 @@
     "published_at": "2026-11-26"
   },
   {
+    "title": "Data Layer para e-commerce: guia completo de auditoria",
+    "slug": "auditoria-data-layer-ecommerce",
+    "url": "https://adrock.com.br/blog/auditoria-data-layer-ecommerce",
+    "description": "Audite eventos de comércio eletrônico no GA4, dataLayer, items, valores, transaction_id e testes de regressão.",
+    "category": "Analytics e Dados",
+    "published_at": "2026-12-14"
+  },
+  {
     "title": "Deduplicação de conversões: GA4, Google Ads e Meta",
     "slug": "auditoria-deduplicacao-conversoes",
     "url": "https://adrock.com.br/blog/auditoria-deduplicacao-conversoes",
@@ -294,6 +302,14 @@
     "description": "Audite a integração CRM e Google Ads, click IDs, horários, valores, deduplicação e resultados de importação.",
     "category": "Analytics e Dados",
     "published_at": "2026-12-11"
+  },
+  {
+    "title": "Janelas de atribuição: como evitar distorções nas métricas de performance",
+    "slug": "auditoria-janelas-atribuicao",
+    "url": "https://adrock.com.br/blog/auditoria-janelas-atribuicao",
+    "description": "Audite janelas, modelos, datas e divergências de atribuição entre GA4, Google Ads e Meta Ads.",
+    "category": "Analytics e Dados",
+    "published_at": "2026-12-14"
   },
   {
     "title": "Auditoria Meta Pixel e CAPI: qualidade dos sinais",
@@ -1934,6 +1950,14 @@
     "description": "Discover monday.com, a Work OS platform for project management, team collaboration and process automation. Learn benefits and how to sign up with Ad Rock.",
     "category": "Ferramentas e Parcerias",
     "published_at": "2026-01-07"
+  },
+  {
+    "title": "Monitoramento de tracking: como criar uma rotina semanal de auditoria",
+    "slug": "monitoramento-tracking-auditoria-semanal",
+    "url": "https://adrock.com.br/blog/monitoramento-tracking-auditoria-semanal",
+    "description": "Crie uma rotina semanal de auditoria de tracking com indicadores, BigQuery, alertas, diagnóstico e gestão de incidentes.",
+    "category": "Analytics e Dados",
+    "published_at": "2026-12-15"
   },
   {
     "title": "Mídia paga em 2026: as mudanças que profissionais de marketing precisam fazer agora | Ad Rock",
