@@ -472,10 +472,10 @@
     "published_at": "2025-09-19"
   },
   {
-    "title": "Black Box IA: o que é o Blackbox AI em português | Ad Rock",
+    "title": "Blackbox AI: o que é, como funciona e como usar | Ad Rock",
     "slug": "blackbox-ai-codificacao-inteligente",
     "url": "https://adrock.com.br/blog/blackbox-ai-codificacao-inteligente",
-    "description": "O que é o Black Box IA (Blackbox AI): gere e explique código no VS Code e em outras IDEs. Há versão gratuita com limite mensal.",
+    "description": "Descubra o que é o Blackbox AI, como funciona para gerar e revisar código no VS Code e outras IDEs, e como usar a versão gratuita na prática.",
     "category": "Ferramentas e Parcerias",
     "published_at": "2025-10-22"
   },
@@ -808,10 +808,10 @@
     "published_at": "2026-03-18"
   },
   {
-    "title": "DigitalOcean no Brasil: o que é a Digital Ocean | Ad Rock",
+    "title": "DigitalOcean no Brasil: preços, benefícios e uso | Ad Rock",
     "slug": "digitalocean-cloud-brasil-beneficios",
     "url": "https://adrock.com.br/blog/digitalocean-cloud-brasil-beneficios",
-    "description": "O que é a DigitalOcean (Digital Ocean) no Brasil: droplets, custo previsível e implantação opcional com a Ad Rock, parceira oficial.",
+    "description": "Veja como funciona a DigitalOcean no Brasil: preços em dólar previsíveis, benefícios dos Droplets, quando vale a pena e como implantar com a Ad Rock.",
     "category": "Tendências e Mercado",
     "published_at": "2025-08-25"
   },
@@ -1440,6 +1440,14 @@
     "published_at": "2025-09-17"
   },
   {
+    "title": "Google Trends no GA4: diagnostique quedas com Ask Advisor",
+    "slug": "google-trends-ga4-ask-advisor-demanda-busca",
+    "url": "https://adrock.com.br/blog/google-trends-ga4-ask-advisor-demanda-busca",
+    "description": "Entenda a integração Google Trends e Ask Advisor no GA4, com exemplos, prompts, análise de sazonalidade, SEO e diagnóstico de quedas de tráfego.",
+    "category": "SEO e IA",
+    "published_at": "2026-12-28"
+  },
+  {
     "title": "Google Workspace e a Tributação no Brasil em 2026: o que muda com CBS e IBS | Ad Rock",
     "slug": "google-workspace-brasil-2026-tributacao",
     "url": "https://adrock.com.br/blog/google-workspace-brasil-2026-tributacao",
@@ -1760,10 +1768,10 @@
     "published_at": "2026-06-17"
   },
   {
-    "title": "Meta Ads Brasil 2026: o que muda na tributação e como ajustar seu orçamento de anúncios | Ad Rock",
+    "title": "Tributação Meta Ads Brasil 2026: o que muda | Ad Rock",
     "slug": "meta-ads-brasil-2026-tributacao",
     "url": "https://adrock.com.br/blog/meta-ads-brasil-2026-tributacao",
-    "description": "A partir de 2026, a Meta (Facebook e Instagram Ads) vai repassar aos anunciantes brasileiros tributos que antes eram absorvidos internamente. Veja o impacto no custo, como funcionará para contas pré-pagas e pós-pagas, e o que fazer para planejar corretamente.",
+    "description": "Em 2026, a Meta repassa tributos aos anunciantes no Brasil. Veja o impacto no orçamento de contas pré e pós-pagas e como ajustar suas campanhas.",
     "category": "Mídia e Performance",
     "published_at": "2025-11-10"
   },
@@ -1808,10 +1816,10 @@
     "published_at": "2026-08-21"
   },
   {
-    "title": "Meta Ads: programar data e hora no anúncio | Ad Rock",
+    "title": "Como programar data e hora no anúncio Meta Ads | Ad Rock",
     "slug": "meta-ads-programacao-data-hora-nivel-anuncio",
     "url": "https://adrock.com.br/blog/meta-ads-programacao-data-hora-nivel-anuncio",
-    "description": "No Meta Ads, agora dá para programar data e hora de início e término no nível do anúncio, não só no conjunto. Veja o que muda na prática.",
+    "description": "Aprenda a programar data e hora de início e término direto no nível do anúncio no Meta Ads, sem criar novos conjuntos, e otimize suas campanhas.",
     "category": "Mídia e Performance",
     "published_at": "2026-03-04"
   },
@@ -2056,18 +2064,18 @@
     "published_at": "2026-07-08"
   },
   {
-    "title": "Orçamento mínimo Meta Ads Brasil 2026: quanto investir (com exemplos reais) | Ad Rock",
+    "title": "Orçamento mínimo Meta Ads Brasil 2026: valores | Ad Rock",
     "slug": "orcamento-minimo-meta-ads-brasil-2026",
     "url": "https://adrock.com.br/blog/orcamento-minimo-meta-ads-brasil-2026",
-    "description": "Descubra quanto investir em Meta Ads no Brasil em 2026, com exemplos reais de orçamento diário, CPC médio e estratégias para começar com ROI.",
+    "description": "A Meta permite iniciar com R$ 5 a R$ 10/dia, mas qual é o mínimo estratégico no Brasil em 2026? Veja valores ideais por objetivo e exemplos reais.",
     "category": "Mídia e Performance",
     "published_at": "2026-03-22"
   },
   {
-    "title": "O que é Discover no Google e como otimizar | Ad Rock",
+    "title": "O que é Google Discover: como aparecer e otimizar | Ad Rock",
     "slug": "otimizacao-google-discover-e-botao-seguir",
     "url": "https://adrock.com.br/blog/otimizacao-google-discover-e-botao-seguir",
-    "description": "O que é o Google Discover: um feed que exibe conteúdos com base nos seus interesses, sem busca. Veja como aparecer e usar o botão Seguir.",
+    "description": "Entenda o que é o Google Discover, como otimizar seu site para aparecer no feed sem depender de buscas e como ativar o botão Seguir para gerar tráfego.",
     "category": "SEO e IA",
     "published_at": "2025-09-04"
   },
@@ -2464,10 +2472,10 @@
     "published_at": "2025-09-11"
   },
   {
-    "title": "SEO, GEO, AIO, AEO, SXO? A sopa de letrinhas do marketing em 2025 explicada | Ad Rock",
+    "title": "SEO, GEO, AIO, AEO e SXO em 2026: guia prático | Ad Rock",
     "slug": "seo-geo-aio-aeo-sxo-explicado",
     "url": "https://adrock.com.br/blog/seo-geo-aio-aeo-sxo-explicado",
-    "description": "Entenda o que são SEO, GEO, AIO, AEO e SXO e como aplicar cada técnica de forma prática. Post técnico com referências e exemplos reais para 2025.",
+    "description": "Entenda as diferenças entre SEO, GEO, AIO, AEO e SXO em 2026 e veja como aplicar cada estratégia para ranquear no Google e nas buscas por IA.",
     "category": "SEO e IA",
     "published_at": "2025-09-09"
   },
@@ -2816,10 +2824,10 @@
     "published_at": "2025-09-25"
   },
   {
-    "title": "Zapier: automações, integrações, planos e preços | Ad Rock",
+    "title": "Zapier: automações, preços e consultoria | Ad Rock",
     "slug": "zapier-automacao-integracoes-precos-consultoria-ad-rock",
     "url": "https://adrock.com.br/blog/zapier-automacao-integracoes-precos-consultoria-ad-rock",
-    "description": "Saiba o que é Zapier, como funcionam Zaps, Tables, Forms e IA, quanto custa e como a Ad Rock configura automações para sua empresa.",
+    "description": "Guia do Zapier: como funcionam Zaps, integrações, planos e preços atualizados, além de como a consultoria da Ad Rock automatiza sua operação.",
     "category": "Ferramentas e Parcerias",
     "published_at": "2026-11-18"
   },
