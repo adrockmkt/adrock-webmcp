@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "article_count": 355,
+  "article_count": 357,
   "articles": [
     {
       "slug": "10-pilares-do-geo-visibilidade-ia-search",
@@ -120,6 +120,13 @@
       "path": "blog-articles/alexa-skill-jogos-futebol-brasileiro-vozes.json",
       "content_length": 4905,
       "content_bytes": 5070
+    },
+    {
+      "slug": "algoritmo-instagram-como-funciona-alcance",
+      "url": "https://adrock.com.br/blog/algoritmo-instagram-como-funciona-alcance",
+      "path": "blog-articles/algoritmo-instagram-como-funciona-alcance.json",
+      "content_length": 3991,
+      "content_bytes": 4123
     },
     {
       "slug": "algoritmo-meta-ads-estrategias-performance",
@@ -1207,6 +1214,13 @@
       "content_bytes": 1515
     },
     {
+      "slug": "google-search-console-mcp-seo-ia-generativa",
+      "url": "https://adrock.com.br/blog/google-search-console-mcp-seo-ia-generativa",
+      "path": "blog-articles/google-search-console-mcp-seo-ia-generativa.json",
+      "content_length": 1216,
+      "content_bytes": 1248
+    },
+    {
       "slug": "google-sponsored-results-nova-interface-anuncios",
       "url": "https://adrock.com.br/blog/google-sponso%E2%80%8Bred-results-nova-interface-anuncios",
       "path": "blog-articles/google-sponsored-results-nova-interface-anuncios.json",
@@ -1546,8 +1560,8 @@
       "slug": "menos-de-um-terco-das-buscas-google-geram-cliques",
       "url": "https://adrock.com.br/blog/menos-de-um-terco-das-buscas-google-geram-cliques",
       "path": "blog-articles/menos-de-um-terco-das-buscas-google-geram-cliques.json",
-      "content_length": 10864,
-      "content_bytes": 11161
+      "content_length": 10918,
+      "content_bytes": 11213
     },
     {
       "slug": "meta-ads-brasil-2026-tributacao",

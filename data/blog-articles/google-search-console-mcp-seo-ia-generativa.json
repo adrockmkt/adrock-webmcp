@@ -1,0 +1,11 @@
+{
+  "slug": "google-search-console-mcp-seo-ia-generativa",
+  "url": "https://adrock.com.br/blog/google-search-console-mcp-seo-ia-generativa",
+  "title": "Google Search Console MCP: guia técnico para SEO e IA",
+  "description": "Google Search Console MCP: descubra o endpoint, autenticação OAuth, ferramentas de leitura, exemplos de análise de SEO, AI Overviews e AI Mode, e limitações.",
+  "category": "SEO e IA",
+  "published_at": "2026-12-29",
+  "content": "O Google Search Console está passando por uma transformação que vai muito além dos seus novos relatórios de desempenho. Depois da liberação oficial de dados de buscas generativas na API Search Console, profissionais de SEO identificaram um endpoint MCP hospedado em um domínio de APIs do Google, capaz de disponibilizar dados de pesquisa para agentes de inteligência artificial.\nA descoberta ganhou repercussão em 22 de dezembro de 2026. Para quem trabalha com SEO técnico, auditorias, desenvolvimento de agentes e automação de relatórios, ela representa uma possibilidade interessante: conversar com um assistente que consulta diretamente os dados autorizados da propriedade, em vez de exportar planilhas repetidamente.\nÉ importante, entretanto, separar a evidência técnica de um lançamento oficial. Até a publicação deste artigo, não encontramos um anúncio do Google Search Central nem documentação específica de lançamento do MCP do Search Console. Os relatos de funcionamento são de terceiros; este endpoint ainda não foi homologado pela Ad Rock em uma propriedade de cliente.\nO Google lançou oficialmente um MCP do Search Console?\nO endereço identificado por desenvolvedores e profissionais de SEO é o seguinte:",
+  "content_length": 1216,
+  "content_bytes": 1248
+}
